@@ -1,5 +1,7 @@
 # D2C GLOW - Skincare Sales Dashboard | Power BI
 
+![Dashboard Screenshot](Screenshot%20from%202026-12-28%2021-54-59.png)
+
 ## Project Overview
 Analysed sales data of D2C Skincare Brand - D2C GLOW and built an interactive dashboard in Power BI to track sales performance and customer buying behaviour.
 
